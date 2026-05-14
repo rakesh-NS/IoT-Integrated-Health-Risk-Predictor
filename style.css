@@ -1,0 +1,48 @@
+/* style.css */
+:root{
+  --bg1: #05668d;
+  --bg2: #028090;
+  --card: rgba(255,255,255,0.95);
+  --accent: #02c39a;
+}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", Roboto, Arial;
+  background: linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:#042a2b;
+}
+
+.container{
+  max-width: 920px;
+  margin: 40px auto;
+  background: var(--card);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+h1{ color:#023047; margin:0; }
+
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:8px;
+  background:var(--accent);
+  color:white; text-decoration:none;
+  font-weight:600;
+}
+
+.field{ width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #ccc; }
+.small{ width:48%; display:inline-block; box-sizing:border-box; }
+.small + .small{ margin-left:4%; }
+
+.notice{ background:#fff3cd; padding:10px; border-radius:8px; color:#856404; }
+
+.card{ background:white; padding:12px; border-radius:8px; margin-top:12px; }
